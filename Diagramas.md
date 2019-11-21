@@ -1,1 +1,1 @@
-# Diagrama de Criticalidad y Secuencia.![](https://github.com/efmz200/Graph-API-Visualizer/blob/master/2019-11-21%20(3).png)
+![](https://github.com/efmz200/Graph-API-Visualizer/blob/master/2019-11-21%20(5).png)
