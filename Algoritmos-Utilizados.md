@@ -1,4 +1,4 @@
-## Algoritmo de Dijkstra  
+# Algoritmo de Dijkstra  
 _Dijkstra_ es un algoritmo que encuentra el camino más corto de un nodo hacia cualquier otro nodo.
 
 En esta aplicación, el algoritmo es implementado en la clase `Dijkstra` mediante el uso de `HashMap`,`HashSet` y `Lista`, siguiendo el siguiente procedimiento:
@@ -11,7 +11,7 @@ En esta aplicación, el algoritmo es implementado en la clase `Dijkstra` mediant
 ***
 
 
-### `execute`:  
+## `execute`:  
 Este método recibe como parámetro el id del nodo inicial, a continuación crea varias instancias de `HashSet` y `HashMap`:  
 * `settledNodes`: `HashSet`, almacena los nodos a los que ya se ha encontrado el camino más corto.  
 * `unsettledNodes`: `HashSet`, almacena los nodos cuyo camino no se ha determinado.  
@@ -38,7 +38,7 @@ while(unsettledNodes.size() > 0){
 5. Utilizando el nodo como referencia, se obtienen agregan los nodos hacia los que hay camino a `distance` con su valor respectivo, a `predecessors` utilizando como llave el nodo de referencia, y a `unsettledNodes`.
 
 
-### `getPath`:
+## `getPath`:
 Este método recibe como parámetro el id del nodo objetivo, a continuación crea una instancia de `Lista`:  
 * `path`: `Lista`, almacena los nodos que van conformando el camino del nodo objetivo al nodo inicial.
 
