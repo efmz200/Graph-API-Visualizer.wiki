@@ -8,5 +8,7 @@ Profesor:
 Luis Diego Noguera Mena
 
 Elaborado por:  
-Adrián José Chacón Campos       2018194775  
-Esteban Morales Ureña           2018171928
+Adrián José Chacón Campos  
+Erick Fabian Madrigal Zavala  
+Esteban Adolfo Morales Ureña  
+Sebastian Josue Mora Monge
