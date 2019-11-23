@@ -1,0 +1,1 @@
+Graph API Visualizer es una aplicación que permite el análisis de grafos, en este caso, formados mediante información referente a llamadas telefónicas y su duración;la informacion necesaria para la formacion de estos grafos transita y se maneja apatir de un servidor local, el cual la estructura de los mismos llamese nodos y vertices. 
